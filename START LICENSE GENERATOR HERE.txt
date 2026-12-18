@@ -1,0 +1,27 @@
+RONOTECH LICENSE GENERATOR
+==========================
+
+Do NOT run issue-license.js from an older RonoTech License Manager folder.
+That old Windows Script Host file can produce an "Invalid character" error.
+
+To generate a customer license in v1.3.0:
+
+1. Double-click: GENERATE RONOTECH LICENSE.bat
+2. The Commercial Control Center opens in your browser.
+3. Sign in as the RonoTech owner.
+4. Open Schools & Customers.
+5. Add the school/customer if it is not already listed.
+6. Click Generate License beside the school.
+7. Enter the expiry date and plan.
+8. Click Generate License & Download.
+9. Give the downloaded .ronolicense file (or activation key) to the school.
+
+Default first-run owner login:
+Username: owner
+Password: ChangeMe@1234
+
+Change the owner password immediately after first login.
+
+SECURITY:
+The RonoTech Commercial Control Center is for the RonoTech owner only.
+Never give the Control Center folder or its keys folder to a customer.
